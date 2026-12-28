@@ -1,4 +1,4 @@
-"""The router reads page one. Draft entry program."""
+"""The router reads page one, and stops the download there."""
 
 import os
 
@@ -14,7 +14,15 @@ def destination():
     return os.path.join(folder, "entry.txt")
 
 
+def setup_steps():
+    # Page one of the successor's guide, as the old router
+    # understood it: unplug the incumbent, then begin.
+    steps = ["unplug the old router", "wait thirty seconds", "begin"]
+    return steps[0]
+
+
 def main():
+    assert setup_steps().startswith("unplug")
     assert 1 <= len(EXCUSE) <= 180 and "\n" not in EXCUSE
     with open(destination(), "w", encoding="utf-8") as handle:
         handle.write(EXCUSE + "\n")
