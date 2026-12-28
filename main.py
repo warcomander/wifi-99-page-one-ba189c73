@@ -1,4 +1,8 @@
-"""The router reads page one, and stops the download there."""
+"""The router reads page one, and stops the download there.
+
+Entry program for the Wi-Fi excuse competition: writes the
+router's one-line excuse to entry.txt in the output folder.
+"""
 
 import os
 

@@ -6,7 +6,8 @@
 
 A Wi-Fi router's one-line excuse at 99 percent, written to
 /output/entry.txt by a tiny Python program. The router read
-page one.
+page one of its replacement's setup guide, and stopped the
+download there.
 
 ## Run it
 
